@@ -1,0 +1,1 @@
+O'quv markazi uchun crm
